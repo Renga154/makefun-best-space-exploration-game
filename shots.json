@@ -1,0 +1,26 @@
+[
+  {
+    "name": "1-cover.jpg",
+    "query": "?seed=1",
+    "description": "Inner homeward current chain after two coordinates: route inspection of Pale Glass dunes (DIRECT 21.5 F / 00:10 vs VIA CURRENTS 1.5 F / 00:13; home DIRECT 39.8 F vs CURRENT CHAIN 3.1 F). FUEL 35/80, TIDE 05:56, COORDINATES 2/3, 8 currents, zoom 0.425.",
+    "capture": "tools/capture-shots.py cover"
+  },
+  {
+    "name": "2-awakening.jpg",
+    "query": "?seed=1",
+    "description": "First survey at Singing Reef, anchor choice open (Home Lantern 0.9 F, Pale Glass dunes 0.8 F, Glass Reach 0.5 F, Singing Ring ocean 0.5 F). FUEL 80/80, TIDE WAITING 08:00, COORDINATES 0/3.",
+    "capture": "tools/capture-shots.py cover"
+  },
+  {
+    "name": "3-frontier.jpg",
+    "query": "?seed=1",
+    "description": "Far band after the Mirror Engine finding: Last Living reef -> Quiet Mirror basin current selected with reversal preview (1 charge; homeward plan 7.7 -> 16.5 F). FUEL 33/80, TIDE 06:19, COORDINATES 2/3.",
+    "capture": "tools/capture-shots.py frontier"
+  },
+  {
+    "name": "4-homecoming.jpg",
+    "query": "?seed=1",
+    "description": "Docked at Home Lantern: EXPEDITION RETURNED, COORDINATES 3/3, 12 worlds surveyed, 12 currents, tide remaining 04:19, FUEL 5/80; current chain and atlas route visible.",
+    "capture": "tools/capture-shots.py frontier"
+  }
+]
