@@ -1,0 +1,117 @@
+{
+ "note": "Live DOM/state readouts at the moment of each capture (tools/capture-shots.py, seed 1, 1280x800).",
+ "1-cover.jpg": {
+  "hud": "FUEL 35/80 TIDE 05:56 COORDINATES 2/3",
+  "panel": "WICK / TUNING-FORK SURVEY TUG\nPale Glass dunes\n\nGLASS DUNES · BAND 1 · 1/2 SITES\n\nDIRECT\n21.5 F / 00:10\nVIA CURRENTS\n1.5 F / 00:13\n\nHOMEWARD PLAN\n\nDIRECT HOME\n39.8 F / 00:18\nCURRENT CHAIN\n3.1 F / 00:29\n\nCOORDINATE 2 RECOVERED · NAVIGATION 2/3 · return to Home Lantern\n\nHOLD E · SURVEY SITE 2\nRESUME FLIGHT [P]PLOT HOME [H]\nATLAS / LANTERN REACH\n\n36 SYSTEMS · 108 WORLDS\n8 SURVEYED · 10/216 SITES · 8 CURRENTS\n\nALL FINDINGSNEW EXPEDITION",
+  "note": "ROUTE INSPECTION / CLOCK PAUSED",
+  "journal": "COORDINATE 2 RECOVERED\nNAVIGATION 2/3 · return to Home Lantern\nMagnetic keel\nBRAKE FORCE +18%\nQuiet Mirror basin → Scarlet Magnetic spindle\nONE-WAY CURRENT · flow fuel −95%",
+  "fuel": 35.71,
+  "tide": 356.67,
+  "scale": 0.425,
+  "ship": {
+   "x": 1630,
+   "y": 273
+  },
+  "currents": [
+   "world-0-0>home",
+   "world-1-0>world-0-0",
+   "world-2-0>world-1-0",
+   "world-9-0>world-2-0",
+   "world-10-0>world-9-0",
+   "world-11-0>world-10-0",
+   "world-18-0>world-11-0",
+   "world-19-0>world-18-0"
+  ],
+  "reversals": 0,
+  "coordinates": [
+   1,
+   2
+  ],
+  "status": "playing",
+  "selected": "Pale Glass dunes"
+ },
+ "2-awakening.jpg": {
+  "hud": "FUEL 80/80 TIDE · WAITING 08:00 COORDINATES 0/3",
+  "panel": "WICK / TUNING-FORK SURVEY TUG\nCURRENT AWAKENING\n\nLIVING REEF · Singing Reef\n\nFUEL +33.7 (deposit spent)\nCHOOSE CURRENT ANCHOR · clock paused\nHOMEWARD · Home Lantern 0.9 F\nDIRECT 13.7 F / 00:07 · CURRENT 0.9 F / 00:08\nOUTWARD · Pale Glass dunes 0.8 F\nDIRECT 11.0 F / 00:06 · CURRENT 0.8 F / 00:07\nHOMEWARD · Glass Reach 0.5 F\nDIRECT 7.0 F / 00:04 · CURRENT 0.5 F / 00:05\nOUTWARD · Singing Ring ocean 0.5 F\nDIRECT 7.0 F / 00:04 · CURRENT 0.5 F / 00:05\nATLAS / LANTERN REACH\n\n36 SYSTEMS · 108 WORLDS\n1 SURVEYED · 1/216 SITES · 0 CURRENTS\n\nALL FINDINGSNEW EXPEDITION",
+  "note": "CURRENT AWAKENING / CHOOSE A DIRECTION",
+  "journal": "Fuel spores\nFUEL +33.7 (deposit spent)\nHome Lantern\nDeparture fuel: 60 / 80. Recover three coordinates, then hold E at home.",
+  "fuel": 80,
+  "tide": 480,
+  "scale": 0.648,
+  "ship": {
+   "x": 444,
+   "y": -302
+  },
+  "currents": [],
+  "reversals": 0,
+  "coordinates": [],
+  "status": "tutorial",
+  "selected": "Singing Reef"
+ },
+ "3-frontier.jpg": {
+  "hud": "FUEL 33/80 TIDE 06:19 COORDINATES 2/3",
+  "panel": "WICK / TUNING-FORK SURVEY TUG\nLast Living reef\n\nLIVING REEF · BAND 3 · 1/2 SITES\n\nDIRECT\n2.0 F / 00:02\nVIA CURRENTS\n2.0 F / 00:02\n\nHOMEWARD PLAN\n\nDIRECT HOME\n97.3 F / 00:42\nCURRENT CHAIN\n7.7 F / 01:11\n\nLast Living reef → Quiet Mirror basin · ONE-WAY CURRENT · flow fuel −95%\n\nHOLD E · SURVEY SITE 2\nRESUME FLIGHT [P]PLOT HOME [H]\nREVERSAL PREVIEW · 1 CHARGE\nAFTER [R] Quiet Mirror basin → Last Living reef\nHOMEWARD PLAN 7.7 → 16.5 F (ADDS 8.8 F)\nREVERSE CURRENT [R] · 1\nATLAS / LANTERN REACH\n\n36 SYSTEMS · 108 WORLDS\n9 SURVEYED · 11/216 SITES · 9 CURRENTS\n\nALL FINDINGSNEW EXPEDITION",
+  "note": "ROUTE INSPECTION / CLOCK PAUSED",
+  "journal": "Last Living reef → Quiet Mirror basin\nONE-WAY CURRENT · flow fuel −95%\nMirror engine\nCURRENT REVERSALS +1 · select a link, press R\nCOORDINATE 2 RECOVERED\nNAVIGATION 2/3 · return to Home Lantern",
+  "fuel": 33.48,
+  "tide": 379.19,
+  "scale": 0.525,
+  "ship": {
+   "x": 4038,
+   "y": 250
+  },
+  "currents": [
+   "world-0-0>home",
+   "world-1-0>world-0-0",
+   "world-2-0>world-1-0",
+   "world-9-0>world-2-0",
+   "world-10-0>world-9-0",
+   "world-11-0>world-10-0",
+   "world-18-0>world-11-0",
+   "world-19-0>world-18-0",
+   "world-20-0>world-19-0"
+  ],
+  "reversals": 1,
+  "coordinates": [
+   1,
+   2
+  ],
+  "status": "playing",
+  "selected": "Last Living reef"
+ },
+ "4-homecoming.jpg": {
+  "hud": "FUEL 5/80 TIDE 04:19 COORDINATES 3/3",
+  "panel": "WICK / TUNING-FORK SURVEY TUG\nEXPEDITION RETURNED\n\nAll three coordinates restored. The Lantern Reach remembers your road.\n\nCOORDINATES 3/3\n12 worlds surveyed · 12 currents\nTide remaining 04:19\n\nNEW EXPEDITIONREVIEW ATLAS\nATLAS / LANTERN REACH\n\n36 SYSTEMS · 108 WORLDS\n12 SURVEYED · 15/216 SITES · 12 CURRENTS\n\nALL FINDINGSNEW EXPEDITION",
+  "note": "LANTERN REACH / EXPEDITION ARCHIVE",
+  "journal": "COORDINATE 3 RECOVERED\nNAVIGATION 3/3 · return to Home Lantern\nMagnetic keel\nBRAKE FORCE +20%\nFolded Glass dunes → Pale Living reef\nONE-WAY CURRENT · flow fuel −95%",
+  "fuel": 5.43,
+  "tide": 259.23,
+  "scale": 0.458,
+  "ship": {
+   "x": 79,
+   "y": -44
+  },
+  "currents": [
+   "world-0-0>home",
+   "world-1-0>world-0-0",
+   "world-2-0>world-1-0",
+   "world-9-0>world-2-0",
+   "world-10-0>world-9-0",
+   "world-11-0>world-10-0",
+   "world-18-0>world-11-0",
+   "world-19-0>world-18-0",
+   "world-20-0>world-19-0",
+   "world-27-0>world-20-0",
+   "world-28-0>world-27-0",
+   "world-29-0>world-28-0"
+  ],
+  "reversals": 1,
+  "coordinates": [
+   1,
+   2,
+   3
+  ],
+  "status": "won",
+  "selected": "Home Lantern"
+ }
+}
